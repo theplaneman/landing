@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background: #fafafa;
+  scroll-behavior: smooth;
+}
+
+/* --- Layout Helpers --- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.container.narrow {
+  max-width: 700px;
+}
+
+.image_box {
+  display: flex;
+  justify-content: space-around;
+  height: 300px;
+}
+
+.story-image-full img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 60px 0;
+  border-radius: 8px;
+}
+
+/* Image Grid */
+.story-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.story-images img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.story-card {
+  background: #fff;
+  margin: 100px auto;
+  padding: 70px 40px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.05);
+  max-width: 850px;
+}
+
+
+/* --- Hero Sections --- */
+.hero,
+.page-hero {
+  background: #f9f9f9;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h2,
+.page-hero h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero p,
+.page-hero p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: #555;
+}
+
+/* --- Services --- */
+.services {
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.services h3 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 50px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.service {
+  background: #fafafa;
+  padding: 40px 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.service h4 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.service p {
+  color: #666;
+}
+
+/* Home Image Gallery */
+
+.home-image-spread {
+  padding: 90px 0;
+}
+
+.spread-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.spread-grid img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+
+/* --- Projects --- */
+.projects-grid {
+  padding: 80px 20px;
+}
+
+.projects-grid .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+  width: 100%;
+  display: block;
+  height: 300px;
+  object-fit: cover;
+}
+
+.project-card h4 {
+  padding: 16px;
+  font-size: 18px;
+  color: #2a2a2a;
+}
+
+/* --- Contact --- */
+.contact-card {
+  padding: 80px 20px;
+}
+
+.contact-form {
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.contact-card form {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.contact-card form:focus-within {
+  transform: translateY(-2px);
+}
+
+input, textarea {
+  padding: 18px 16px;
+  font-size: 16px;
+  min-height: 50px;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.alt-contact {
+  text-align: center;
+  padding: 60px 20px;
+  color: #333;
+}
+
+.email-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 18px;
+  color: #8a1d12; 
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+/* --- Footer --- */
+.site-footer {
+  background: #2c3643;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.site-footer a {
+  color: #ffffff;        
+  text-decoration: none; 
+  transition: opacity 0.3s ease;
+}
+
+.site-footer a:hover {
+  opacity: 0.7;
+  text-decoration: underline;        
+}
+
+/* --- Animations --- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+

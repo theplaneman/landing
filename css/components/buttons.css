@@ -1,0 +1,18 @@
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  background: #b82f2f; 
+  color: #fff;
+  padding: 12px 32px;
+  text-decoration: none;
+  border: 2px solid #b82f2f;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #b82f2f;
+  transform: translateY(-2px);
+}

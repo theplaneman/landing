@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uplowman Creative – Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components/header.css">
+<link rel="stylesheet" href="css/components/buttons.css">
+
+</head>
+
+
+<body>
+  <header class="site-header">
+    <nav class="nav container fade-in">
+      <div class="logo">
+           <a href="index.html">
+      <img src="images/uplowman_white.png" alt="Logo" style="width:200px;height:100px;">
+    </a>
+      </div>
+      <ul class="nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="story.html">The Story</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero fade-in">
+    <div class="container">
+      <h2>Our Projects</h2>
+      <p>Some of our favorite collaborations and creative stories.</p>
+    </div>
+  </section>
+
+  <section class="projects-grid fade-in">
+    <div class="container">
+      <div class="grid">
+        <div class="project-card scroll-fade">
+          <img src="images/carbis_logo.png" alt="Carbis Logo">
+          <h4>Web Design - Carbis Partners</h4>
+        </div>
+        <div class="project-card scroll-fade">
+          <img src="images/sipshed_logo.jpg" alt="Bottle Shop photography">
+          <h4>Graphic Design – The Sipshed</h4>
+        </div>
+        <div class="project-card scroll-fade">
+          <img src="images/brotherton_mockup.jpg" alt="Brotherton">
+          <h4>Product Photography – Brotherton Capital</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section class="content story-card scroll-fade" style="text-align:center;">
+    <div class="container narrow">
+      <h3>Want to Collaborate?</h3>
+      <p>If you’re ready to tell your story through thoughtful design, we’d love to hear from you.</p>
+      <a href="contact.html" class="btn" style="margin-top:20px;">Get in Touch</a>
+    </div>
+  </section>
+
+
+  <footer class="site-footer fade-in">
+    <div class="container">
+      <p>© 2025 Uplowman Creative</p>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.scroll-fade').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

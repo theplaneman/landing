@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uplowman Creative – Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/buttons.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container scroll-fade">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/uplowman_white.png" alt="Logo" style="width:200px;height:100px;">
+        </a>
+      </div>
+      <ul class="nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="story.html">The Story</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero scroll-fade">
+    <div class="container">
+      <h2>Let’s Work Together</h2>
+      <p>Whether you're building a brand, refreshing your identity, or launching something new — we’re here to help bring your story to life.</p>
+    </div>
+  </section>
+
+  <section class="contact-card scroll-fade">
+    <div class="container narrow">
+      <form>
+        <label>Name</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Message</label>
+        <textarea rows="6" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="alt-contact scroll-fade">
+    <div class="container narrow">
+      <p>Prefer email?</p>
+      <a href="mailto:tristantjdonald@gmail.com" class="email-link">
+        tristantjdonald@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer scroll-fade">
+    <div class="container">
+      <p>© 2025 Uplowman Creative</p>
+    </div>
+  </footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.scroll-fade').forEach(el => observer.observe(el));
+</script>
+
+
+</body>
+</html>

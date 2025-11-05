@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uplowman Creative – Home</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components/header.css">
+<link rel="stylesheet" href="css/components/buttons.css">
+
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="nav container fade-in">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/uplowman_white.png" alt="Logo" style="width:200px;height:auto;">
+        </a>
+      </div>
+      <ul class="nav__list">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="story.html">The Story</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero fade-in">
+    <div class="hero__content container narrow">
+      <h2>Creative design for people who care about impact.</h2>
+      <p>We build brands and websites that help small businesses tell their stories and grow with clarity and confidence.</p>
+      <a class="btn" href="contact.html">Let’s Talk</a>
+    </div>
+  </section>
+
+  <section class="services scroll-fade">
+    <div class="container">
+      <h3>What We Do</h3>
+      <div class="service-grid">
+        <div class="service">
+          <h4>Web Design</h4>
+          <p>Responsive websites crafted to engage and convert visitors.</p>
+        </div>
+        <div class="service">
+          <h4>Photography</h4>
+          <p>High-quality imagery that elevates your visual storytelling.</p>
+        </div>
+        <div class="service">
+          <h4>Graphic Design</h4>
+          <p>Logos, branding, and printed materials that feel truly you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-image-spread scroll-fade">
+    <div class="container">
+      <div class="spread-grid">
+        <img src="images/image_5.jpg" alt="">
+        <img src="images/image_7.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+<section>
+  <div data-tf-live="01K9A064AKF7ZKSGYS5GZWTPK3"></div><script src="//embed.typeform.com/next/embed.js"></script>
+</section>
+   
+  <section class="content story-card scroll-fade">
+    <div class="container narrow" style="text-align:center;">
+      <h3>Let’s Build Something Meaningful</h3>
+      <p>Whether you're starting fresh or evolving what’s already there, we’re here to help bring clarity to your visual voice.</p>
+      <a href="contact.html" class="btn" style="margin-top:20px;">Start the Conversation</a>
+    </div>
+  </section>
+
+  <footer class="site-footer fade-in">
+    <div class="container">
+      <p>© 2025 Uplowman Creative</p>
+      <p><a href="mailto:tristantjdonald@gmail.com">tristantjdonald@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.scroll-fade').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

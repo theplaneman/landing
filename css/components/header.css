@@ -1,0 +1,38 @@
+/* --- Header --- */
+.site-header {
+  background: #2c3643;
+  color: #fff;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo h1 {
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav__list a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.nav__list a:hover,
+.nav__list a.active {
+  opacity: 0.7;
+}

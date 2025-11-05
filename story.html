@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uplowman Creative – The Story</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/buttons.css">
+
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container fade-in">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/uplowman_white.png" alt="Logo" style="width:200px;height:100px;">
+        </a>
+      </div>
+      <ul class="nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="story.html">The Story</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero fade-in">
+    <div class="container">
+      <h2>Our Story</h2>
+      <p>Born from a love of design, photography, and storytelling — we help small businesses express their unique personality through clean, timeless, meaningful creative work.</p>
+    </div>
+  </section>
+
+  <section class="content scroll-fade">
+    <div class="container narrow">
+      <p>Based in the South West of England, our studio works with small businesses, independents and passionate founders across the UK and beyond.</p>
+      <p>Every project starts with listening — understanding your goals, your audience, and what makes your story worth telling. From there, we build thoughtful design solutions that reflect your values and drive measurable results.</p>
+    </div>
+  </section>
+
+  <section class="story-image-full scroll-fade">
+    <img src="images/image_4.jpg" alt="Coastline">
+  </section>
+
+  <section class="content scroll-fade">
+    <div class="container narrow">
+      <p>We believe design works best when it feels natural — when everything has a reason to be there, and nothing is louder than it needs to be.</p>
+      <p>Whether we're building a new brand from the ground up, refreshing your visual identity, or designing a website that finally feels like you — our goal is always the same:</p>
+      <h3 style="margin-top: 20px; text-align:center;">Make it simple. Make it useful. Make it memorable.</h3>
+
+      <div class="story-images scroll-fade">
+        <img src="images/image_1.jpg" alt="">
+        <img src="images/image_2.jpg" alt="">
+        <img src="images/image_3.jpg" alt="">
+        <img src="images/image_9.jpg" alt="">
+
+      </div>
+    </div>
+  </section>
+
+  <section class="content story-card scroll-fade">
+    <div class="container narrow">
+      <h3>Ready to tell your story?</h3>
+      <p>Let’s build something meaningful.</p>
+      <a href="contact.html" class="btn" style="margin-top: 20px;">Let’s Chat</a>
+    </div>
+  </section>
+
+  <footer class="site-footer fade-in">
+    <div class="container">
+      <p>© 2025 Uplowman Creative</p>
+    </div>
+  </footer>
+
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.scroll-fade').forEach(el => observer.observe(el));
+</script>
+
+
+</body>
+</html>
